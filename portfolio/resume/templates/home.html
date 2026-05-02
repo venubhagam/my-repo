@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content1 %}
+<div class="row-my-5">
+    <div class="col-12 d-flex justify-content-center align-items-center">
+
+    
+       <div class="circular-image-container">
+      <img class="circular-image" src=" {% static 'images/mypic.jpg' %}" alt="image">
+       </div>
+    </div>
+</div>
+<div class="col-12 text-center  mt-3">
+    <h4 class="title">Hi, my name is </h4>
+    <div class="name">
+        <h1>Venu Bhagam</h1>
+        <h1> I am a Full stack Devloper</h1>
+    </div>
+
+    <div class="col-12 text-center mt-3">
+        <div class="col-12 d-flex justify-content-center align-items-center">
+            <a href="https: //www.linkedin.com/in/bhagam-venu-55a601367/" 
+          target="_blank" class="ms-3">
+          <img src="{% static 'images/linkedin.png' %}" alt="images/linkedin.png" width="50" height="50" class="social_link">
+        </a>
+
+        <a href="instagram.com/mr_venu_225" target="_blank" class="ms-3">
+          
+          <img src="{% static 'images/insta.jpeg' %}" alt="images/instagram" width="50" height="50"class="social_link">
+        </a>
+        </div>
+
+    </div>
+
+
+</div>
+{% endblock content1 %}
